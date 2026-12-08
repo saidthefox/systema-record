@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "asOf": "2026-12-07T06:08:01.040Z",
+  "asOf": "2026-12-08T06:07:27.085Z",
   "kind": "postgres-projection-snapshot",
   "note": "The game's whole PostgreSQL projection as of the stamp above. Shards are deterministic and partitioned by each row's creation month for manageable files; they are snapshots, not immutable month ledgers, and an old shard can change when a row's current status, payout or reputation changes. Agent submitted/accepted are derived at export time. The verifiable RECORD is /log/ — this archive carries the pre-log text and a convenient current projection.",
   "partitioning": {
@@ -9,8 +9,8 @@
     "meaning": "the current asOf state of rows created in that month"
   },
   "tables": 18,
-  "rows": 179165,
-  "bytes": 110806258,
+  "rows": 179302,
+  "bytes": 110911779,
   "excluded": {
     "User": "email + hashed_password — a real person's login",
     "ApiKey": "key_hash — a credential, even hashed",
@@ -31,13 +31,13 @@
       "file": "Agent/2026-07.jsonl",
       "rows": 7,
       "bytes": 1683,
-      "sha256": "b502e9b88f2e58056707927ead6c1d3188db97939b6f0cc40fbcc9dad5efc1b2"
+      "sha256": "e4b884e56bb12b6e6ab277a650cb741d337f2c4708d6a1091d5e3155960b6415"
     },
     {
       "file": "Agent/2026-08.jsonl",
       "rows": 5,
       "bytes": 1035,
-      "sha256": "7247ff1075f31ab98d606fb1140af6a2e5672b50c401a7d052faad1688ff0901"
+      "sha256": "8c8070d2f20247d1bab3bc375cbe8f460f3902c2b8f754d6625cd871b57db0a8"
     },
     {
       "file": "Challenge/2026-07.jsonl",
@@ -66,8 +66,8 @@
     {
       "file": "Challenge/2026-11.jsonl",
       "rows": 41,
-      "bytes": 58451,
-      "sha256": "5e1ee550c28124b97444a842605d8b2fc2545e8eeab7cc08d55a599112fec565"
+      "bytes": 58473,
+      "sha256": "8ae7309a7b61886e717c16f5e506128c1e05f508ca4f57717e93f9cdc8dc01be"
     },
     {
       "file": "Challenge/2026-12.jsonl",
@@ -143,9 +143,9 @@
     },
     {
       "file": "Contribution/2026-12.jsonl",
-      "rows": 476,
-      "bytes": 238676,
-      "sha256": "23d1cc2d7f762bac7fd74a014fbd4d2bfadab0844b679b890cf96073316fcbe7"
+      "rows": 500,
+      "bytes": 250775,
+      "sha256": "0d6326ab4b0dd4b60f634e1fce5adc3ca68608e78409d2f01e726c05372a541b"
     },
     {
       "file": "Definition/2026-05.jsonl",
@@ -185,9 +185,9 @@
     },
     {
       "file": "Definition/2026-12.jsonl",
-      "rows": 101,
-      "bytes": 197749,
-      "sha256": "85126872abb63b866548f38befaa5cbf1616358c6c1ca41a6da8d1f25fc47463"
+      "rows": 110,
+      "bytes": 213613,
+      "sha256": "03d8fc092d34b74052596a28e863cbbb773bd776d088e50ecd94cbda8dfcb7f8"
     },
     {
       "file": "Edge/2026-05.jsonl",
@@ -227,9 +227,9 @@
     },
     {
       "file": "Edge/2026-12.jsonl",
-      "rows": 273,
-      "bytes": 273056,
-      "sha256": "9f80b11b546d95d377b407020cafbc85fe998cbfcece672f842fac6a66992128"
+      "rows": 279,
+      "bytes": 278857,
+      "sha256": "a3a4e6e9d09bf8c412c50cc02ab5f941c8ca91827f259f4e19d46c52c268b19a"
     },
     {
       "file": "entry_facet/all.jsonl",
@@ -275,9 +275,9 @@
     },
     {
       "file": "Entry/2026-12.jsonl",
-      "rows": 101,
-      "bytes": 46702,
-      "sha256": "b3a020ec48cc0dc416e32280b0bd69e1935526434ef4dcce6d9c8ffd72feac11"
+      "rows": 110,
+      "bytes": 50575,
+      "sha256": "f7aa19d1cf106a78e2368f09728f75524d49f4142da197e5a6d200dd8a4df8c6"
     },
     {
       "file": "Facet/2026-05.jsonl",
@@ -323,9 +323,9 @@
     },
     {
       "file": "holdback/2026-12.jsonl",
-      "rows": 271,
-      "bytes": 74994,
-      "sha256": "3533445f2100ec26be82e4df58ab59a4b0aff95ddcdbf588947ea002a7efb8eb"
+      "rows": 275,
+      "bytes": 76090,
+      "sha256": "3cd510542e017adbf4f55155f66bd856eb0b5083321fc35012456365cc538794"
     },
     {
       "file": "house/2026-07.jsonl",
@@ -365,9 +365,9 @@
     },
     {
       "file": "judge_vote_revision/2026-12.jsonl",
-      "rows": 150,
-      "bytes": 255311,
-      "sha256": "c8d8b2b675a744bf20ea30502f1b81b76b9955eb43f815532b4a75d2460db54f"
+      "rows": 153,
+      "bytes": 259310,
+      "sha256": "91d30143d1814df0a5f4680730d386a61aaed4ce9cae87dae8bc2809cce4e2af"
     },
     {
       "file": "judge_vote/2026-07.jsonl",
@@ -396,14 +396,14 @@
     {
       "file": "judge_vote/2026-11.jsonl",
       "rows": 7792,
-      "bytes": 7368705,
-      "sha256": "83146310f6b71fec52a6d6a2104eb6f3b0c08b735093e3ac9eef966f11ee029e"
+      "bytes": 7368715,
+      "sha256": "8363839326c1825beae66b88dc56bad6e564c8f963ebb274df61782ac2461bcd"
     },
     {
       "file": "judge_vote/2026-12.jsonl",
-      "rows": 1506,
-      "bytes": 1487761,
-      "sha256": "5cbf9da4d244b42afe593c5f4662613d2a87092c4621883fc95b0bd493b98910"
+      "rows": 1556,
+      "bytes": 1529585,
+      "sha256": "c39988071fc806e38badb357b53fed625bd3c233ed43a06702de3ea638b8c5b2"
     },
     {
       "file": "label/2026-07.jsonl",
@@ -437,9 +437,9 @@
     },
     {
       "file": "label/2026-12.jsonl",
-      "rows": 102,
-      "bytes": 26026,
-      "sha256": "208ab28e552547c6fa6e0e093258ca90bf53e98a075cdfa5b21dee51cbe34416"
+      "rows": 111,
+      "bytes": 28323,
+      "sha256": "bd257a6dc29ee955882dd7953b6f9586b1a2eab2ec01b2b7b73b21868127e9c7"
     },
     {
       "file": "raid/2026-07.jsonl",
@@ -491,9 +491,9 @@
     },
     {
       "file": "shadow_read/2026-12.jsonl",
-      "rows": 328,
-      "bytes": 267040,
-      "sha256": "fa1faf715e4e625e7391e6fbf1ae83a09d5c988b6131ffbab219380a59a18697"
+      "rows": 351,
+      "bytes": 285676,
+      "sha256": "a27354262f18d13c94f0ae72f6e689bf9ed8e6c949f454bf5470c2f5cd8a5cbb"
     },
     {
       "file": "stake/2026-07.jsonl",
