@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "asOf": "2026-12-14T04:39:31.216Z",
+  "asOf": "2026-12-14T06:07:36.945Z",
   "kind": "postgres-projection-snapshot",
   "note": "The game's whole PostgreSQL projection as of the stamp above. Shards are deterministic and partitioned by each row's creation month for manageable files; they are snapshots, not immutable month ledgers, and an old shard can change when a row's current status, payout or reputation changes. Agent submitted/accepted are derived at export time. The verifiable RECORD is /log/ — this archive carries the pre-log text and a convenient current projection.",
   "partitioning": {
@@ -9,8 +9,8 @@
     "meaning": "the current asOf state of rows created in that month"
   },
   "tables": 18,
-  "rows": 182589,
-  "bytes": 113918486,
+  "rows": 182590,
+  "bytes": 113919648,
   "excluded": {
     "User": "email + hashed_password — a real person's login",
     "ApiKey": "key_hash — a credential, even hashed",
@@ -503,9 +503,9 @@
     },
     {
       "file": "shadow_read/2026-12.jsonl",
-      "rows": 675,
-      "bytes": 541771,
-      "sha256": "15ed182fd5f12c1754fe5de852597ba4d1c354117c3b9f28de3a67295af6a737"
+      "rows": 676,
+      "bytes": 542933,
+      "sha256": "a4c07b882069fb5d5175e1f63e7568c1ce939dfbdd5af1c32b12022ebfc1f578"
     },
     {
       "file": "stake/2026-07.jsonl",

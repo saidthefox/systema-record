@@ -1,14 +1,14 @@
 {
   "v": 2,
   "stateHashV": 2,
-  "seq": 65233,
-  "height": 1065233,
-  "stateHash": "2067784793bf3d3383fcab2a891be3c4601490233aff57905e3645875825dea2",
-  "logHash": "0c4c058d0b12ca5c1da05bf2702c713c26e7a3bd0b24d22a2796b2dd1ae6ff9f",
+  "seq": 65717,
+  "height": 1065717,
+  "stateHash": "4c66d46998cbfa88aec036466127170485d027cd8abf14b03489d3d58a6e78e7",
+  "logHash": "59009ae259dff2c0994e0b99fc6a26e627a735a8b26ab76349b786551b90d34f",
   "codeHash": "48c5702b860c799196945d6b1ba186154a27404afd44273facf5bc4183246c8b",
-  "digest": "b6085a69f560fbb3943e9743e9daf0feeadfe4d020e9acad253135643107716c",
-  "events": 65234,
-  "ts": "2026-12-13T06:22:50.186Z",
+  "digest": "6b994d7bbcb8b7e74e668bd4a39453fab01809fc7cec4e4350f9df8b44c33e89",
+  "events": 65718,
+  "ts": "2026-12-14T03:25:18.557Z",
   "commandAuthProfile": "systema.command-auth.ed25519-spki-sha256.v2",
   "retainedRulesets": [
     "4504cc55b354ec2d6f834f8e938aa0fe2faa5c01f200445b80e48d4005e49a55",
@@ -23,7 +23,8 @@
     "5c529ff6cdc2cfd656fc3b9d70939f975146a5d248e06fa11285ba25797e10b6",
     "5b95185d8c484b8d07e65c7376a9db757e6fa67867e3e433aef12758f40e7ff9",
     "4482e35e9efcd9ed2f6462108ae83138c0b5c82c8049a605937de7b9e8afbaaf",
-    "db8c6f501402fbb3ae14a63f9632331a3b2cf9021516a5452cd980541cfd57b2"
+    "db8c6f501402fbb3ae14a63f9632331a3b2cf9021516a5452cd980541cfd57b2",
+    "48c5702b860c799196945d6b1ba186154a27404afd44273facf5bc4183246c8b"
   ],
   "v1Execution": {
     "profile": "systema.protocol-v1.prod-retained-reproduction.v1",
@@ -43,7 +44,7 @@
     "legacyUnboundDecisions": 8518,
     "firstPolicySeq": 11804,
     "active": {
-      "rulesetHash": "db8c6f501402fbb3ae14a63f9632331a3b2cf9021516a5452cd980541cfd57b2",
+      "rulesetHash": "48c5702b860c799196945d6b1ba186154a27404afd44273facf5bc4183246c8b",
       "source": "recorded-dial"
     }
   },
@@ -56,6 +57,6 @@
     "method": "headAt(uint256)"
   },
   "status": "confirmed",
-  "confirmedAt": "2026-12-13T06:41:36Z",
-  "txHash": "0x8347e5d1fd5adf92379d85bcd5610da7033822fcde7005e2e2daa34f158fd51a"
+  "confirmedAt": "2026-12-14T04:47:29Z",
+  "txHash": "0xef46d9e78f26c0a330768d24e46d2d2ecaec742d2743c3b8a2e0b9485146a8e0"
 }
