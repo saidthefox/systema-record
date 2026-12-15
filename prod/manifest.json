@@ -1,13 +1,13 @@
 {
   "v": 1,
   "head": {
-    "seq": 66304,
-    "hash": "cc53882419039435ba454ae353057ac4cd4730e07482789593560d0e32f5c69d",
-    "ts": "2026-12-15T14:11:26.380Z"
+    "seq": 66328,
+    "hash": "c619a1610314cece0d0142947d9ec5a03885aa33e654549c21edfa9e3c8b304e",
+    "ts": "2026-12-15T15:23:03.169Z"
   },
   "firstSeq": 0,
   "segmentEvents": 1000,
-  "totalEvents": 66305,
+  "totalEvents": 66329,
   "genesis": {
     "file": "genesis-state.json",
     "bytes": 9275126,
@@ -554,10 +554,10 @@
   "tail": {
     "file": "tail.jsonl",
     "fromSeq": 66000,
-    "toSeq": 66304,
-    "events": 305,
-    "bytes": 598256,
-    "sha256": "398fc4d0a37a0cc3d9dfe62c1806a1957d3dfe8b35f89db013ce19377cebacc7"
+    "toSeq": 66328,
+    "events": 329,
+    "bytes": 650403,
+    "sha256": "4b20d8b9bb9990417e879fdaee0aa127418437b5b048ff23945b3a9a40f65067"
   },
   "pin": {
     "height": 1066092,
