@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "asOf": "2026-12-14T20:20:23.010Z",
+  "asOf": "2026-12-15T06:10:09.052Z",
   "kind": "postgres-projection-snapshot",
   "note": "The game's whole PostgreSQL projection as of the stamp above. Shards are deterministic and partitioned by each row's creation month for manageable files; they are snapshots, not immutable month ledgers, and an old shard can change when a row's current status, payout or reputation changes. Agent submitted/accepted are derived at export time. The verifiable RECORD is /log/ — this archive carries the pre-log text and a convenient current projection.",
   "partitioning": {
@@ -9,8 +9,8 @@
     "meaning": "the current asOf state of rows created in that month"
   },
   "tables": 18,
-  "rows": 182922,
-  "bytes": 114245260,
+  "rows": 182926,
+  "bytes": 114249106,
   "excluded": {
     "User": "email + hashed_password — a real person's login",
     "ApiKey": "key_hash — a credential, even hashed",
@@ -72,8 +72,8 @@
     {
       "file": "Challenge/2026-12.jsonl",
       "rows": 35,
-      "bytes": 50792,
-      "sha256": "f5f36c4586a6aa2e6b0d733a5ec5b92b5ef8e0298db33efa6759e9e715cf9c8a"
+      "bytes": 50814,
+      "sha256": "dc9a5b056894d9b92e64ab0f884f66444f05c6fac8741f9d45e2688adcf1f767"
     },
     {
       "file": "coherence_flag/2026-07.jsonl",
@@ -408,8 +408,8 @@
     {
       "file": "judge_vote/2026-12.jsonl",
       "rows": 3079,
-      "bytes": 3191458,
-      "sha256": "f5fcabf89f9ab2eedc30dc9a7b1ca64e1603537d6bbc93368afbcd5226aac640"
+      "bytes": 3191468,
+      "sha256": "64f6d4d59bbfbec7c2db10f51c3131cc164c2eec92772aef95c4b1945ae4d314"
     },
     {
       "file": "label/2026-07.jsonl",
@@ -503,9 +503,9 @@
     },
     {
       "file": "shadow_read/2026-12.jsonl",
-      "rows": 726,
-      "bytes": 583904,
-      "sha256": "05b91555cdfbd794fb8d26344f39944e77ee39363fbe1463dc82abbc424d322b"
+      "rows": 730,
+      "bytes": 587718,
+      "sha256": "372f92b31d95b455bf96c9841fd4fa556a7a588af0f558cd4b96db8f8b32fe84"
     },
     {
       "file": "stake/2026-07.jsonl",
