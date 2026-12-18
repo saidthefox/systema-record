@@ -1,13 +1,13 @@
 {
   "v": 1,
   "head": {
-    "seq": 67544,
-    "hash": "d0cfc25c2d91212d18672393a115986effc162d5de3ef4b02371274eded0e7a1",
-    "ts": "2026-12-18T19:31:17.243Z"
+    "seq": 67560,
+    "hash": "62e5230035c23553a9bab118f3fe45713dcbf68fd98af743e22ea4e22dbcb703",
+    "ts": "2026-12-18T20:45:16.128Z"
   },
   "firstSeq": 0,
   "segmentEvents": 1000,
-  "totalEvents": 67545,
+  "totalEvents": 67561,
   "genesis": {
     "file": "genesis-state.json",
     "bytes": 9275126,
@@ -562,17 +562,17 @@
   "tail": {
     "file": "tail.jsonl",
     "fromSeq": 67000,
-    "toSeq": 67544,
-    "events": 545,
-    "bytes": 1127826,
-    "sha256": "df52903874ac7d91d7f11e64d8f12eb89bde7d9fdd0f34f23fc34b2fc652cd24"
+    "toSeq": 67560,
+    "events": 561,
+    "bytes": 1157305,
+    "sha256": "52106987a466a40bdb76bb08b78aed75c2d22026482ca398d5950db179c7c359"
   },
   "pin": {
-    "height": 1067272,
-    "seq": 67272,
-    "digest": "9cda7a397b309ab65abf4a7a96eabe0df6438d2369c482bab116aef2683c654f",
-    "stateHash": "2e666ce82e9d2dd409e2ce1c0c8fa3d49ce9ffeea5c78d1ff336f902ab61056c",
-    "logHash": "e09d8a5eb56786f4c9a2897e3e4d7f579299910cf7b1787034dab1de5e88dd98",
+    "height": 1067554,
+    "seq": 67554,
+    "digest": "a9ee208a5caeda1316ec02a48d287b0293fe905e5d2f50e7fc99086c0a358c67",
+    "stateHash": "d1a178a1d02256aa299b74d580cd11c3b2bfbafc2272e7f9899705b5bcf14637",
+    "logHash": "9e9af3c35d1fdc4e06b6ec4c085cc88c2c7de8c37213b31f4e648684a1dc5ca7",
     "v": 2,
     "recipe": "sha256(stateHash|logHash|seq)",
     "codeHash": "ac5d1943041015a373178aceca6d7f19c2be88df576bffcd25a515ee5a6f6691",
@@ -582,7 +582,7 @@
       "contract": "0x0EFa83693F6c64683B6E4a601BfB6dcfb6BCc720",
       "method": "headAt(uint256)"
     },
-    "txHash": "0x1d758fd35fba584cc38f94ca5426b5da8ebe645d2d16c18bfc77e32d35684334"
+    "txHash": "0x01b05c69598207c99856bad913879615f5f6bb42e7b08600314688c4a8aa4ef8"
   },
   "note": "Segments are COMPLETE and IMMUTABLE — cache them forever. tail.jsonl is the live end of the record and changes constantly; never cache it. Concatenate genesis-state.json + every segment in order + tail.jsonl to hold exactly what the sequencer wrote — then do not take our word for any of it: git clone https://github.com/saidthefox/systema-verify && cd systema-verify && npm ci && ./bin/systema-verify <this url>. It folds the record with the published law and reads the anchor back off World Chain, which is the only claim here that does not depend on trusting this server."
 }
