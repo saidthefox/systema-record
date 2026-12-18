@@ -1,14 +1,14 @@
 {
   "v": 2,
   "stateHashV": 2,
-  "seq": 67155,
-  "height": 1067155,
-  "stateHash": "d75e1696771a9ae49b0d1dc5de535f949a9a8a1ca06c83b1b0450eb6ac1ec824",
-  "logHash": "d816b40a04c82dc8c073cfbb105f2b24276e393cb07ad56120a7afb38d51c373",
+  "seq": 67272,
+  "height": 1067272,
+  "stateHash": "2e666ce82e9d2dd409e2ce1c0c8fa3d49ce9ffeea5c78d1ff336f902ab61056c",
+  "logHash": "e09d8a5eb56786f4c9a2897e3e4d7f579299910cf7b1787034dab1de5e88dd98",
   "codeHash": "ac5d1943041015a373178aceca6d7f19c2be88df576bffcd25a515ee5a6f6691",
-  "digest": "76a4cb764f79f58955c561bdfabb6a35d736c5854a054da46e701e144caf7d4e",
-  "events": 67156,
-  "ts": "2026-12-17T15:05:01.163Z",
+  "digest": "9cda7a397b309ab65abf4a7a96eabe0df6438d2369c482bab116aef2683c654f",
+  "events": 67273,
+  "ts": "2026-12-18T05:11:12.170Z",
   "commandAuthProfile": "systema.command-auth.ed25519-spki-sha256.v2",
   "retainedRulesets": [
     "4504cc55b354ec2d6f834f8e938aa0fe2faa5c01f200445b80e48d4005e49a55",
@@ -57,6 +57,6 @@
     "method": "headAt(uint256)"
   },
   "status": "confirmed",
-  "confirmedAt": "2026-12-17T15:38:27Z",
-  "txHash": "0x83995cda9d2d2cd2bd2baf9c95ff32b890fadf5cd29cc96dff5f6c488189e4cd"
+  "confirmedAt": "2026-12-18T05:44:08Z",
+  "txHash": "0x1d758fd35fba584cc38f94ca5426b5da8ebe645d2d16c18bfc77e32d35684334"
 }
