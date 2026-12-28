@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "asOf": "2026-12-28T05:11:47.089Z",
+  "asOf": "2026-12-28T06:05:23.838Z",
   "kind": "postgres-projection-snapshot",
   "note": "The game's whole PostgreSQL projection as of the stamp above. Shards are deterministic and partitioned by each row's creation month for manageable files; they are snapshots, not immutable month ledgers, and an old shard can change when a row's current status, payout or reputation changes. Agent submitted/accepted are derived at export time. The verifiable RECORD is /log/ — this archive carries the pre-log text and a convenient current projection.",
   "partitioning": {
@@ -9,8 +9,8 @@
     "meaning": "the current asOf state of rows created in that month"
   },
   "tables": 18,
-  "rows": 190885,
-  "bytes": 121093930,
+  "rows": 190891,
+  "bytes": 121100769,
   "excluded": {
     "User": "email + hashed_password — a real person's login",
     "ApiKey": "key_hash — a credential, even hashed",
@@ -371,9 +371,9 @@
     },
     {
       "file": "judge_vote_revision/2026-12.jsonl",
-      "rows": 788,
-      "bytes": 1409101,
-      "sha256": "bf1b8e0997d4021fa72eafb742f5950a0d0dac73bea38f77b6b298f0cb9aaba3"
+      "rows": 790,
+      "bytes": 1412078,
+      "sha256": "5d1046f8fe62275e5d5a1f5cc2012b616fc2c77bac88c0fa895003fbe09c509a"
     },
     {
       "file": "judge_vote/2026-07.jsonl",
@@ -407,9 +407,9 @@
     },
     {
       "file": "judge_vote/2026-12.jsonl",
-      "rows": 6276,
-      "bytes": 6309132,
-      "sha256": "3edf1425158340b46c7a8003d09b5eb1694eb930fb278238c803f2048c1f018d"
+      "rows": 6278,
+      "bytes": 6311321,
+      "sha256": "84feb397ea0b8fbbf735a9eb906ecb85eb8e4e6a41b256217f6f815424563fca"
     },
     {
       "file": "label/2026-07.jsonl",
@@ -503,9 +503,9 @@
     },
     {
       "file": "shadow_read/2026-12.jsonl",
-      "rows": 1498,
-      "bytes": 1238462,
-      "sha256": "0bf8c218e54ac9c158f1a34f0001d7b382c32a5fd627c7dc6b2dabc1f2af6532"
+      "rows": 1500,
+      "bytes": 1240135,
+      "sha256": "62b47e1139937fb1a58438cf7c17e429488aff6d328fbe3ed86761ca77bdff53"
     },
     {
       "file": "stake/2026-07.jsonl",
